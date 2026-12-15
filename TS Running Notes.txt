@@ -1,0 +1,54 @@
+239_240 PlayWright Batch:
+-------------------------
+Software Testing:To test the developers developed app is working according to client requirements or not.
+Quality App:
+Defect App:
+
+1.Manual Testing:WithOut using any tools.
+STLC:
+
+2.Automation Testing:By using automation tools.
+Selenium:4G:Prgramming Language:Java Python .net JS Ruby 
+Selenium with Java 
+
+PlayWright:5G:Advanced tool
+Prgramming Language:Java Python .net nodejs->JS TS
+PlayWright with nodejs[JS/TS] 
+Yes:Node-JS-->JS/TS
+Programming Language:JS/TS
+Automation Script:PlayWright
+Variables DataTypes Arrays if for Inheritance
+
+JS/TS:
+Software Developers:100% 
+Automation Test Engineers:Basic
+
+Washing Clothes:
+Manual:Human Efforts[100%]
+Automation:Human Efforts[30%] + Machine[70%]
+
+TestCases Writing[Test Design]->Human
+TestCases Excution[100TC->10hrs]->Human
+Result Analysis->Human
+----------------
+TestScript Writing->Human
+TestScript Excution-->Playwright
+Result Analysis->Human
+
+3kms->Walk:Manual[30mins] Vehicle[10mins]
+
+Project:Application:
+Domains:Nature of the one App.
+E-Commerce:Amazon,FlipCart,Meeshow etc...
+Social Media:FaceBook,Instagram,Whatsup etc..
+Food Delivery:Zomato Swiggy etc..
+Banking:SBI HDFC ICICI etc..
+Insurence:LICetc..
+Ticket Booking:IRCTC TSRTC APSRTC BookMyShow etc..
+Online Meetings:Teams Zoom GoogleMeet etc..
+
+Amazon FaceBook Zomato SBI LIC IRCTC Zoom 
+
+End-To-End Testing[Project/Application]:
+
+https://github.com/krishnasoftwaretrainer/QT_239_240_AutomationTesting_Dec2026.git
