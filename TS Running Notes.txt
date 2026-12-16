@@ -52,3 +52,84 @@ Amazon FaceBook Zomato SBI LIC IRCTC Zoom
 End-To-End Testing[Project/Application]:
 
 https://github.com/krishnasoftwaretrainer/QT_239_240_AutomationTesting_Dec2026.git
+
+
+PlayWright with JS and TS 
+Automation Script:Programming Language Concepts.
+
+JavaScript and TypeScript:Programming Languages 
+-----------------------
+Download and Install:Node-JS[RunTime Environment]
+https://nodejs.org/en/download
+https://playwright.dev/
+NPM:Node Package Manager:
+C:\Users\HP>node --version
+v26.15.0
+C:\Users\HP>npm --version
+11.21.3
+
+Command: npm install -g typescript
+changed 2 packages in 5s
+PS D:\QT\VS Code\QT_239_240_JS_TS_Programs> tsc --version
+Version 7.0.2
+
+Editor:VS-Code
+
+Diff JS and TS:
+--------------
+Write Program:
+Compilation:Error Checking[.ts]
+Excution:OutPut[.js]
+
+
+Development:Writing Programs
+Testing:Compilation
+Delivery:Excution
+
+a=20,b=Krishna
+a+b;
+30
+20Krishna 
+
+Numbers:22 33.44   99  99.99
+String:"Krishna"
+Boolean:true false
+
+Type Safety 
+Strict Typing: 10   krishna true 
+a=20
+a=Krishna 
+a=true
+
+a:number=20;
+a=Krishna 
+a=true 
+
+
+DataTypes and Variables:
+----------------------
+1.Number:number:675 -5789  99.99  -567.35344
+2.String:string:"567"  "krishna@gmail.com"
+3.Boolean:boolean:true false
+
+Variables:Container:Hold/Store the values.
+Declaration:
+Syntax:variablename; b;
+variablename:datatype;  a:number;
+Initialization: 
+variablename=value; b=11;
+variablename:datatype=value; a:number=10;
+Re-Initialization: b=12; b=13;b=true  a=20;  a=30;
+
+a=10   20=b
+a=20
+num1:number=30;
+Here,
+a is variable
+number is datatype
+= is Assignment Operator
+10 is Value
+
+DataTypes
+Variables 
+Scope 
