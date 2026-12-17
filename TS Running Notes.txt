@@ -130,6 +130,98 @@ number is datatype
 = is Assignment Operator
 10 is Value
 
-DataTypes
+Pre-Define:number  string  let 
+User-Define:Variable: a,b,c  num1 num2 sum 
+Rules:Digit SS   num1
+
+num1=22; 
+
+DataTypes:Number String Boolean
+Variables:User-Defined
+Scope
+
+Syntax:
+KeyWord VariableName=Value;
+KeyWord VariableName:datatype=Value;
+
+Normal:Can hold single value. 
+Object:
+
+htno:101
+sname:Krishna
+course:Testing
+fee:10k
+
+String datatype values we can store in 3ways:
+"  " :Double Quotes 
+'	': Single Quotes
+`	`: BackTick 
+
+Scope of Variables:
+---------------
+1.Global Scope
+2.Function Scope
+3.Block Scope
+
+Scope is decide by 3 keywords:
+
+var:Function Scope[Use within function only]
+Re-Declaration is possible.
+Re-Initialization is possible.
+
+let :Block Scope[Use within block level only]
+Re-Declaration is not possible.
+Re-Initialization is possible.
+
+const:Block Scope[Use within block level only]
+Re-Declaration is not possible.
+Re-Initialization is not possible.
+
+DataTypes 
 Variables 
-Scope 
+Scope of Variables 
+
+Tokens:
+------
+1.KeyWords:Pre-define/Library/Built-in/Reserved
+function var let const if number string etc...
+
+2.Identifiers:User-Define
+Function Names: addition
+Variable Name: num1 num2 num3 
+Class Names:
+Object Names: 
+Method Names: 
+etc....
+
+3.Literals:Variable values 
+Number type Literals:55 99.99
+String type Literals: "Testing"
+Boolean type Literals: true
+
+4.Constants:We cant Re-Initialization
+var ->Not Constant
+let ->Not Constant
+const->Constant 
+
+const pi:number=3.14;
+pi=3.15; //Error
+
+5.Variables:
+
+6.DataTypes:
+
+Errors in JS/TS:
+------------
+Syntax Errors:Compilation time
+Exceptions:RunTime Errors 
+
+Comments in JS/TS:
+----------------
+Executable Statements:Enabled :Compilation and Excution
+Non-Executable Statements:Disabled:No Compilation and No Excution
+
+//:Single Line Comments
+/*  */:Multi Line Comments
+
+Operators in JS/TS:
