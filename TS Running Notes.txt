@@ -334,3 +334,92 @@ Post-Decrement:d--:First Print then Decrement:5
 
 6.Ternary Operator:
 ------------------
+Another form of if condition.
+?  :
+a=20
+a>10: true 
+
+Sequential Flow:Step by Step  
+
+Control Flow Statements in JS/TS:
+-------------------------------
+1.Conditional/Branching/Selection:
+if():
+simple-if()
+if-else()
+else-if()
+nested-if()
+
+switch():
+
+2.Looping/Iterative:
+for()
+while()
+do-while()
+nested-loops
+
+3.Jumping:
+break
+continue
+return
+
+Definition
+Syntax
+FlowChart 
+Explanation
+Example Program
+
+Simple-if(): TBS 
+----------
+Relational Operators:< <= > >=
+Input:Numbers 
+OutPut:Boolean:true false
+TBS:True Block Statements
+FBS:False Block Statements
+
+Syntax:
+-----
+if(Condition) true/false
+{
+TBS;
+}
+Null Value
+
+if-else(): TBS FBS 
+----------
+Syntax:
+-----
+if(Condition) true/false
+{
+TBS; Positive
+}
+else
+{
+FBS; Negative
+}
+TC1:
+Enter 18 Eligible Pass [Not-Eligible Fail]
+Enter 17 Not-Eligible Pass[Eligible Fail]
+Defect->Report 
+
+else-if() or ladder-if():
+------------------------
+Syntax:
+------
+if(Condition-1) true/false
+{
+TBS;
+}
+else if(Condition-2)true/false
+{
+TBS;
+}
+else if(Condition-3)
+{
+TBS;
+}
+else
+{
+FBS;
+}
+
