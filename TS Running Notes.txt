@@ -423,3 +423,115 @@ else
 FBS;
 }
 
+
+Nested-if()
+---------
+Syntax:
+----
+if(Condition) //Outer T T F 
+{
+if(Condition) //Inner T F
+{
+Body;  TBS 
+}
+else  //Inner
+{
+Body; FBS;
+}
+else  //Outer 
+{
+Body; FBS;
+}
+
+simple-if() if-else() else-if() nested-if()
+
+Switch():
+--------
+cases:
+break;
+default==else 
+
+Syntax:
+-------
+switch(Comparison)
+{
+case 1:
+{
+body; TBS;
+break;
+}
+case 2:
+{
+body; TBS;
+break;
+}
+case 3:
+{
+body; TBS;
+break;
+}
+default
+{
+Body; FBS;
+}
+
+II.Looping/Iterative:
+-------------------
+ATM: balance  Withdraw Deposit 
+Counted:10times 
+Infinite:
+
+for():Counted:50
+If you know how many times the loop is executing before: for loop 
+balance check 
+Syntax:
+-------
+for(InitialValue;Condition;Increment/Decrement)
+{
+Body;
+}
+
+while():Un-Counted:Infinite
+If you know how many times the loop is executing before: while loop 
+balance check 
+Syntax:
+----
+while(true)  //Infinite
+{
+Body;
+}
+
+InitialValue;
+while(Condition)
+{
+Body;
+Increment/Decrement;
+}
+Entry-Control:Condition is True then will excute body.
+for()
+while()
+
+Exit-Control:First time it excutes the body without checking the condition from second time onwards it verfy the condition.
+
+do-while():
+Syntax:
+-----
+InitialValue;
+do 
+{
+Body;
+Increment/Decrement;
+}while(Condition);
+
+Nested for() loop:
+--------------
+
+Jumping Statements:
+
+Arrays:
+
+Strings:
+
+Functions:
+
+OOPS Concepts:
