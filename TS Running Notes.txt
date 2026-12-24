@@ -645,3 +645,79 @@ Array Size=Rows * Columns
 		  B28
 		  C28
 		  D28 	28
+Array Methods:
+------------
+Push Pop Unshift Shift Slice Splice indexOf lastIndexOf length includes reverse etc....
+
+Strings in JS/TS:
+----------------
+Collection of Characters.
+A to Z, a to z, 0 to 9, SS[@$#^%$&^*^&]
+
+3ways:
+-----
+'	'
+"	"
+`	`
+
+
+
+=: Assignment a=10 name="Krishna"
+== :Comparison  a==b :Compares only Values  
+===:Comparison  a===b :Compares Values and datatypes 
+
+a=10  b="10"
+
+a==b  :true 
+a===b :10 ===10:true  number===string:false
+
+Basic Concepts:
+Functions: 
+Syntax:
+-------
+function FunctionName1() //Declaration
+{
+Body;
+}
+function FunctionName2() //Declaration
+{
+Body;
+}
+FunctionName1() //Calling
+FunctionName2() //Calling
+
+With Parameter
+Without Parameter
+
+With ReturnType
+Without ReturnType
+
+1.Without Parameter and Without ReturnType
+addition():void 
+
+2.Without Parameter and With ReturnType
+substraction():number
+{
+return value;
+}
+
+3.With Parameter and Without ReturnType
+multiplication(num1:number,num1:number):void
+
+4.With Parameter and With ReturnType
+division(num1:number,num1:number):number
+{
+return value;
+}
+
+
+
+
+OOPS Concepts:
+Methods
+Constructors
+Inheritance
+Polymorphism
+Data Abstraction
+Encapsulation
+Exception Handling

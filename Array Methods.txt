@@ -1,0 +1,137 @@
+1) push() Method
+The push() method is used to add one or more elements at the end of an array.
+It modifies the original array and returns the new length of the array.
+Syntax: arrayName.push(value);
+Example: let numbers: number[] = [10, 20, 30];
+numbers.push(40, 50);
+console.log(numbers);
+Output: [10, 20, 30, 40, 50]
+======================
+2) pop() Method
+The pop() method is used to remove the last element from an array.
+It modifies the original array and returns the removed element.
+Syntax: arrayName.pop();
+Example: let numbers: number[] = [10, 20, 30, 40, 50];
+let removedValue = numbers.pop();
+console.log(numbers);
+console.log(removedValue);
+Output:
+[10, 20, 30, 40]
+50
+===================================
+3) unshift() Method
+The unshift() method is used to add one or more elements at the beginning of an array. It changes the original array by increasing its length.
+The unshift() method returns the new length of the array.
+arrayName.unshift(value);
+Example: let numbers: number[] = [10, 20, 30];
+numbers.unshift(5);
+console.log(numbers);
+Output: [5, 10, 20, 30]
+Adding Multiple Values:
+numbers.unshift(1, 2);
+console.log(numbers);
+Output:[1, 2, 5, 10, 20, 30]
+==============================
+4) shift() Method
+The shift() method is used to remove the first element from an array. It changes the original array by decreasing its length.
+The shift() method returns the element that was removed.
+Syntax: arrayName.shift();
+Example: let numbers: number[] = [10, 20, 30, 40, 50];
+let removedValue = numbers.shift();
+console.log(numbers);
+console.log(removedValue);
+Output:
+[20, 30, 40, 50]
+10
+Explanation:
+- shift() removes the first element from an array.
+- It modifies the original array.
+- It returns the removed element.
+- The array length decreases by one.
+============================================
+6) slice() Method
+The slice() method is used to extract a portion of an array without modifying the original array.
+It returns a new array containing the selected elements.
+Syntax:
+arrayName.slice(startIndex, endIndex);
+Example: let numbers: number[] = [10, 20, 30, 40, 50];
+let result = numbers.slice(1, 4);
+console.log(result);
+console.log(numbers);
+Output:
+[20, 30, 40]
+[10, 20, 30, 40, 50]
+Explanation:
+- slice() extracts elements from the array.
+- The startIndex is included.
+- The endIndex is excluded.
+- It does not modify the original array.
+- It returns a new array.
+===========================================
+7) splice() Method
+The splice() method is used to add, remove, or replace elements at any position in an array.
+It modifies the original array and returns an array containing the removed elements.
+Syntax: arrayName.splice(startIndex, deleteCount, item1, item2);
+1. Removing Elements
+Example: let numbers: number[] = [10, 20, 30, 40, 50];
+let removedValues = numbers.splice(1, 2);
+console.log(numbers);
+console.log(removedValues);
+Output:
+[10, 40, 50]
+[20, 30]
+2. Adding Elements
+Example: let numbers: number[] = [10, 20, 30, 40];
+numbers.splice(2, 0, 25, 27);
+console.log(numbers);
+Output:
+[10, 20, 25, 27, 30, 40]
+3. Replacing Elements
+Example:
+let numbers: number[] = [10, 20, 30, 40];
+numbers.splice(1, 2, 25, 35);
+console.log(numbers);
+Output: [10, 25, 35, 40]
+Explanation:
+- startIndex: Specifies the position where the operation begins.
+- deleteCount: Specifies how many elements to remove.
+- item1, item2: Specifies the new elements to insert.
+- splice() modifies the original array.
+- It returns the removed elements as a new array.
+==================================================
+8) indexOf() Method
+The indexOf() method is used to find the index position of a specified element in an array.
+If the element is found, it returns its index. Otherwise, it returns -1.
+Syntax: arrayName.indexOf(value);
+Example: let numbers: number[] = [10, 20, 30, 40, 50];
+console.log(numbers.indexOf(30));
+Output: 2
+================================================
+9) lastIndexOf() Method
+The lastIndexOf() method is used to find the last occurrence of a specified element in an array.
+It searches the array from right to left and returns the index of the last matching element. If the element is not found, it returns -1.
+Syntax: arrayName.lastIndexOf(value);
+Example: let numbers: number[] = [10, 20, 30, 20, 40];
+console.log(numbers.lastIndexOf(20));
+Output: 3
+==================================================
+10) includes() Method
+The includes() method is used to check whether a specified element exists in an array.
+It returns a Boolean value (true or false).
+Syntax: arrayName.includes(value);
+Example: 
+let numbers: number[] = [10, 20, 30, 40, 50];
+console.log(numbers.includes(30));
+console.log(numbers.includes(60));
+Output:
+true
+false
+================================================
+11) reverse() Method
+Definition: The reverse() method is used to reverse the order of elements in an array.
+It modifies the original array and returns the reversed array.
+Syntax: arrayName.reverse();
+Example: let numbers: number[] = [10, 20, 30, 40, 50];
+numbers.reverse();
+console.log(numbers);
+Output: [50, 40, 30, 20, 10]
