@@ -721,3 +721,132 @@ Polymorphism
 Data Abstraction
 Encapsulation
 Exception Handling
+
+OOPS:Object Oriented Programming Structured Concepts.
+1.Re-Usability:Write Once Use/Run Many Times.
+Inheritance
+Polymorphism
+2.Readability:{ } { }  { }
+3.Security:
+Data Abstraction
+Encapsulation
+
+4Pillers of OOPS:
+-------
+Inheritance
+Polymorphism
+Data Abstraction
+Encapsulation
+
+
+Amazon App:Calculator[+ - * /]:
+Products Cart:+ Developed and Used 
+Price:+ Re-Use 
+Customers:+ Re-Use 
+
+class and object:
+---------------
+class:BluePrint/Template-->Virtual
+Pre-Define Rules/Structure
+
+Objects:Real/Physical
+Behaviour Identity 
+ 
+Students/Teachers 
+Employee/Customers
+
+Syntax:
+------
+class classname
+{
+method1():void 
+{
+Body;
+}
+method2():void 
+{
+Body;
+}
+}
+KeyWord ObjName=new ClassName(); //Declare Object
+ObjName.Method1();
+
+Methods:Similar to functions.
+-------
+Block of Code 
+Re-Usability:Write Once Use/Run Many Times 
+Readability:{ } { } { } 
+Security:private
+Method should be declared inside class only.
+Method you can cal in 2ways:
+1.By using class reference->classname.method()
+2.By using object reference.
+KeyWord ObjName=new ClassName(); //Declare Object
+ObjName.Method1();
+
+Methods are 2Types:
+----------
+1.Static Method:Class reference
+AccessSpecifier static MethodName():ReturnType
+{
+Body;
+}
+classname.method()
+
+2.Instance/Non-Static Method:Object reference
+AccessSpecifier MethodName():ReturnType
+{
+Body;
+}
+ObjName.Method1();
+
+Syntax:Method Signature
+-------
+class classname
+{
+AccessSpecifier MethodName():ReturnType
+{
+Body;
+}
+}
+
+AccessSpecifier:Who can access or reuse specfic method controled by access specifier.
+public:You can access methods anywhere.
+Same Class or Same TS File 
+Outside Class or Outside TS File 
+Child Class 
+
+private:You can access only same class 
+Same Class or Same File 
+Error: Property 'substraction' is private and only accessible within class 'calculator'.
+
+protected:Only Child Class 
+Error: Property 'multiplication' is protected and only accessible within class 'calculator' and its subclasses[Child Class].
+
+By default typescript methods are public access specifier.
+Return Type:
+---------
+With ReturnType:number string boolean any etc..
+These returntypes return the values from called function to calling function.
+Without ReturnType:void 
+void is returntype but it does not returns any value.
+
+By default type script methods are without returntype.
+
+1.Without Parameter and Without ReturnType
+addition():void 
+
+2.Without Parameter and With ReturnType
+substraction():number
+{
+return value;
+}
+
+3.With Parameter and Without ReturnType
+multiplication(num1:number,num1:number):void
+
+4.With Parameter and With ReturnType
+division(num1:number,num1:number):number
+{
+return value;
+}
