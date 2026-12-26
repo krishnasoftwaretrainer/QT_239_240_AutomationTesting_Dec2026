@@ -3,7 +3,7 @@ export class calculator
    public addition():void
    //addition() //Non-static/Instance method
     {
-        let num1:number=40;  //Variables
+        let num1:number=30;  //Variables
         let num2:number=30;
         console.log(`Addition: ${num1+num2}`);
     }
@@ -36,10 +36,10 @@ export class multiply extends calculator
     }
 }
 
-let cal =new calculator(); //Object Creation 
-cal.addition();
-calculator.display(); //clasname.methodname()
-//cal.multiplication(); //Error: Property 'multiplication' is protected and only accessible within class 'calculator' and its subclasses.
+// let cal =new calculator(); //Object Creation 
+// cal.addition();
+// calculator.display(); //clasname.methodname()
+// //cal.multiplication(); //Error: Property 'multiplication' is protected and only accessible within class 'calculator' and its subclasses.
  
-let mult =new multiply(); //Object Creation 
-mult.multiplyMethod(); //Accessing protected method of parent class through child class
+// let mult =new multiply(); //Object Creation 
+// mult.multiplyMethod(); //Accessing protected method of parent class through child class

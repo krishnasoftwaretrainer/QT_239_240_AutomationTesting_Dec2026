@@ -1,4 +1,4 @@
-import { calculator, multiply } from "./samplemethod";
+import { calculator, multiply } from "./samplemethod.js";
 class calculator1
 {
  //+ - * /

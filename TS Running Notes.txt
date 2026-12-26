@@ -833,6 +833,15 @@ void is returntype but it does not returns any value.
 
 By default type script methods are without returntype.
 
+ts Compilation
+js Excution
+
+Built-In:push() pop() unshift() length trim()
+User-Define: addition() substraction() etc..
+public private protected static instance 
+
+4Types of User-Define Methods:
+----------
 1.Without Parameter and Without ReturnType
 addition():void 
 
@@ -850,3 +859,68 @@ division(num1:number,num1:number):number
 {
 return value;
 }
+
+Constructors:
+----------
+Constructor is also one type of method.
+Method should be call through classname or Objname.
+Constructor is not required calling.
+Constructor is automatically executing when ever Object is created.
+Constructor is always Instance/Non-Static.
+Constructor is Object reference not an Class reference.
+In one class we are able to create only one constructor
+and we can create multiple methods.
+
+1.Without Parameter
+2.With Parameter
+
+Syntax:
+----
+class classname
+{
+constructor()
+{
+Body;
+}
+method1()
+{
+Body;
+}
+}
+Object Creation
+Object.method1();
+
+4Pillers of OOPS:
+----------------
+1.Inheritance: Re-Usability
+----------- extends
+Parent[Existing,Super] Class[Properties] and Child[New,Sub] Class 
+
+New/Child class inhertes/acquires the properties from existing/Parent class.
+
+class1
+class2 
+
++: 5times 
++ + + + +:Duplication
++:Parent
+4:Child1 Child2 Child3 Child4
+
+Is-A Relationa Ship 
+
+Car is-a Vehicle, Car extends Vehicle
+Bus is-a Vehicle  Child extends Parent
+Apple is-a Fruit  RC extends Chiru 
+Banana is-a Fruit
+
+Types of Inheritance:
+---------
+1.Single-Level:One Parent and One Child
+2.Multi-Level:Child->Parent, Parent->GrandParent
+3.Hierarchical:One Parent->Child1,Chil2,Child3
+4.Multiple:Parent1,Parent2->Child1
+5.Hybrid:Combinations 
+
+Polymorphism:OverLoading, OverRiding
+Data Abstraction:abstract interface
+Encapsulation

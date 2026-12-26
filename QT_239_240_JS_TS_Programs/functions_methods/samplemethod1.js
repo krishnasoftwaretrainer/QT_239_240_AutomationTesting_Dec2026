@@ -1,4 +1,4 @@
-import { calculator } from "./samplemethod";
+import { calculator } from "./samplemethod.js";
 class calculator1 {
 }
 let cal1 = new calculator(); //Object Creation
