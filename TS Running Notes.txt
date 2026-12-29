@@ -924,3 +924,84 @@ Types of Inheritance:
 Polymorphism:OverLoading, OverRiding
 Data Abstraction:abstract interface
 Encapsulation
+
+Polymorphism:OverLoading, OverRiding
+Data Abstraction:abstract interface
+Encapsulation
+JS/TS:
+
+Polymorphism:Poly + Morphism:Many Forms 
++:2+3,2+3+4
+Payment:Card UPI COD 
+
+1.CompileTime/Static Polymorphism:Method OverLoading
+2.RunTime/Dynamic Polymorphism:Method OverRiding
+
+Method OverLoading:Same method with different parameters.
+
+Human Behaviour: Krishna:Trainer Student Employee Father Son Customer etc..
+
+addition(a:number,b:number)
+addition(a:number,b:number,c:number)
+
+Method OverRiding: Child class overrides/rewrite the parent properties/implementation.
+
+Inheritance
+Method OverRiding
+
+RBI:Parent:Interest:10%
+SBI:Child1:5k:200:2%
+HDFC:Child2:5k:300:3%
+ICICI:Child3:5k:400:4%
+
+
+Data Abstraction:
+----------------
+Tell me about your self:Answer:Parent/Trainer
+1.Inheritance:Student following the same trainer instruction. 
+2.Method OverRiding:Student modified trainer instruction.
+3.Data Abstraction:Trainer not given any instruction, student creating their own instructions.
+
+There is no implementation at parent class , the complete implementation at child class.
+
+In parent class declared one method but not implemented:abstract method
+
+Data abstraction we will achieve in 2ways:
+1.abstract methods
+2.interface
+
+Security:ATM:Withdraw: Cal:
+What: Showing only uses.
+How: Hiding the implementation.
+
+Complete Data Abstraction:100%:All parent methods are un-implemented.
+interface
+
+Partial Data Abstraction:In parent class some methods are implemented and some methods are un-implemented.
+abstract keyword/abstract methods 
+
+Normal Class:Only accepts the implemented methods.
+Syntax:class classname
+Security Level:0%
+Abstract Class:Implemented + Un-Implemented methods.
+Syntax:abstract class classname
+Security Level:50-50%
+Interface Class:Un-Implemented methods.
+Syntax:interface interfaceName
+Security Level:100%
+
+Normal Methods:Implementation
+Abstract Methods:Un-Implemented[No Body] and Implemented.
+
+Interface:
+1.To achieve 100% data abstraction.
+2.To achieve Multiple Inheritance.
+
+One normal class(child) extends only one normal class(parent).
+
+One normal class(child) implements more than one interface classes(parent).
+
+Encapsulation:
+Exception Handling:
+
+PlayWright
