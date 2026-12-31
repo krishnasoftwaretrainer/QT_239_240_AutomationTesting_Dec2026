@@ -1,0 +1,93 @@
+Automation Testing:
+----------------
+PlayWright with JS/TS:
+
+SwagLabs Login:Valid Data:Manual:Pass 
+Open Chrome Browser
+Enter URL 
+Enter Valid Username
+Enter Valid Password
+Click on Login button
+Verify the products page is opened or not 
+
+Write/Convert Automation Script:Human
+Run Automation Script by using Playwright:Tool 
+Report:Pass/Fail:Tool
+
+Playwright Concepts + JS/TS Concepts = Automation Script
+
+Configuration:
+Selenium[4G]/Playwright[5G]
+
+Playwright is rich in documentation.
+https://playwright.dev/docs/intro
+ 
+Playwright Configuration:Local Machine
+Node-JS:JS and TS 
+VS-Code Editor/IDE(Integrated Development Environment)
+Playwright Installation:Folder
+
+Third Party Browsers:Chrome Edge Firefox Safari etc..
+Playwright Inbuilt Browsers: Chromium WebKit Firefox and  Chrome (Android) and Mobile Safari
+npx playwright install ->To install Inbuilt Browsers.
+npx playwright --version: Version 1.66.1
+
+Write and Run first Playwright Script:
+TypeScript Concepts + Playwright Concepts
+
+Synchronisation:
+
+Assertions: Compares the Excepted vs Actual and print the result/report.
+2+3: E:5 A:5 Pass Fail 
+
+Page Fixtures: page 
+
+Open Browser:Before Hooks  
+Enter URL :await page.goto('https://playwright.dev/');
+Verification: Assertion
+Close Browser:After Hooks
+
+Before Hooks:
+Browser:Actual Browser:browser
+Profile:Isolation Browser:context
+New Tab:page 
+
+Before Hooks
+Fixture "browser"-->Launch browser
+Fixture "context"-->Create context
+Fixture "page"-->Create page
+-------------
+After Hooks
+Fixture "page"-->Close page 
+Fixture "context"-->Close context
+
+
+Headed Mode 
+HeadLess Mode 
+Single Browser
+All Browsers 
+Parallel Mode 
+Sequentional Mode 
+Single Test 
+All Tests
+Single File 
+All Files 
+
+CLI:Command Line Interface[Terminal]:Specific Test
+Config file:Working for next all execution
+
+-->npx playwright test:
+All Browsers[3],All Files[1],All Tests[1],Headless,Parallel
+Chromium
+WebKit
+Firefox
+
+-->npx playwright show-report
+
+-->npx playwright test --headed
+All Browsers[3],All Files[1], All Tests[1],Headed,Parallel
+
+Running 3 tests using 3 workers
+
+10TC:1 2 3 4 5 6 7 8 9 10
+
