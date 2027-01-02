@@ -91,3 +91,54 @@ Running 3 tests using 3 workers
 
 10TC:1 2 3 4 5 6 7 8 9 10
 
+Swag Valid Login:
+-----------Manual:Pass Automation Script:
+Enter URL 
+Enter valid Username
+Enter valid Password
+click on Loginbutton
+Verify Products page
+Logout
+
+Codegen 
+
+CLI Commands for PlayWright Execution:
+------------------------------
+1.Execute all Tests.
+npx playwright test 
+2.Execute a specfic test.
+npx playwright test filename.spec.ts 
+npx playwright test example.spec.ts 
+3.Execute a multiple tests.
+npx playwright test filename1.spec.ts filename2.spec.ts
+npx playwright test example.spec.ts sample.spec.ts
+4.Execute a specfic test with test name.
+npx playwright test --grep "testname"
+npx playwright test --grep "has title"
+5.Execute a specfic test with visible browser[Headed]
+npx playwright test --headed
+npx playwright test example.spec.ts --headed
+6.Execute a specfic test with specfic browser
+npx playwright test example.spec.ts --project=chromium
+npx playwright test example.spec.ts --project=firefox
+7.Execute a specfic test with parallel mode
+npx playwright test --fully-parallel
+8.Execute the tests using 1 and 2 workers
+npx playwright test --workers=1
+npx playwright test --workers=2
+9.Execute the previously failed test 
+npx playwright test --last-failed
+10.Generate script using codegen.
+npx playwright codegen
+npx playwright codegen URL 
+npx playwright codegen "https://www.saucedemo.com/"
+11.Open the last HTML report.
+npx playwright show-report
+
+Assignment:Record/generate automation script using codegen.
+https://www.saucedemo.com/
+https://www.opencart.com/
+https://www.demoblaze.com/
+
+Playwright Locators and Actions:
+
